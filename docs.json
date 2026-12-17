@@ -1,0 +1,27 @@
+{
+  "name": "Kitchen planning notes",
+  "description": "Plain-language planning notes for a kitchen renovation in Newcastle and the Hunter.",
+  "sidebar": [
+    {
+      "group": "Planning",
+      "pages": [
+        {
+          "title": "Start here",
+          "href": "/"
+        },
+        {
+          "title": "Drawers or doors? Plan base cabinets from what you own",
+          "href": "/drawer-planning"
+        },
+        {
+          "title": "A three-layer lighting plan for a kitchen",
+          "href": "/kitchen-lighting"
+        },
+        {
+          "title": "Reading two kitchen quotes side by side",
+          "href": "/quote-compare"
+        }
+      ]
+    }
+  ]
+}
